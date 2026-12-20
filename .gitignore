@@ -1,0 +1,18 @@
+# Build and IDE output
+**/.gradle/
+**/build/
+**/bin/
+**/out/
+**/.idea/
+*.iml
+*.class
+.build.gradle.swp
+
+# Local admin tools, generated dumps, and private scramble files
+databaseTest.php
+**/databaseTest.php
+test/
+**/test.txt
+generatedScrambles.txt
+fifteenscrambles/
+fifteen-*.txt

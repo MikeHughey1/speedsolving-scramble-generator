@@ -1,0 +1,1 @@
+java -jar build/libs/weeklycompscrambler-1.0-SNAPSHOT.jar %1 %2
